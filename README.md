@@ -23,7 +23,7 @@ The biblatex-gb7714-2025 package provides an implementation of the bibliography 
 
 biblatex-gb7714-2025 is similar to [biblatex-gb7714-2015](https://github.com/hushidong/biblatex-gb7714-2015), all the options and useages are the same.
 
-The style files (gb7714-2025.cbx/bbx,gb7714-2025ay.cbx/bbx,gb7714.cbx/bbx,gb7714.cbx/bbx) are released in package biblatex-gb7714-2015 on ctan.
+Install [biblatex-gb7714-2015](https://ctan.org/pkg/biblatex-gb7714-2015) from CTAN for both 2015 and 2025 styles. Use `style=gb7714-2025` for numeric citations or `style=gb7714-2025ay` for author–year citations.
 
 
 ---------------------------------------------------------
@@ -94,9 +94,11 @@ gbT7714-2025.pdf 由gbT7714-2025.tex编译得到。
 
 ## Version history:
 
+Here `github` indicates a source update. See [GitHub Releases](https://github.com/hushidong/biblatex-gb7714-2025/releases) for separately published archives.
+
 * 2025/03/03 v1.1t,github,initialized
 * 2025/05/22 v1.1u,ctan,github
 * 2025/06/10 v1.1v,ctan,github
 * 2026/04/11 v1.1w,ctan,github
-* 2026/06/10 v1.1x,ctan,github
+* 2026/06/10 v1.1x, [CTAN](https://ctan.org/pkg/biblatex-gb7714-2015), [GitHub source](https://github.com/hushidong/biblatex-gb7714-2025/tree/4eaf7f1cc91954d4337704be8ce72dd730df44fa)
 
